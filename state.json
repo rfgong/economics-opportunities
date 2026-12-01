@@ -3,7 +3,7 @@
     "failure_count": 4,
     "last_run_ok": false,
     "note": "Page hashes are monitoring signals, not proof of an open or closed call. Weekly semantic verification is performed by the ChatGPT automation.",
-    "refreshed_at": "2026-11-30T22:41:52+00:00",
+    "refreshed_at": "2026-12-01T00:08:00+00:00",
     "version": 1
   },
   "recruiting": {
@@ -14,13 +14,13 @@
         "https://www.amazon.jobs/en/job_categories/economics": {
           "consecutive_failures": 0,
           "content_excerpt": "Economics Teams Locations Job categories Resources Accommodations Benefits Inclusive experiences Interviewing at Amazon Leadership Principles Working at Amazon FAQ Language: en-US Search Language: en-US Search for jobs Title or keyword Location Search Economics Our economists think big and bold. They\u2019re drawn by the thrill of working for a world leader in technology, retail, and content, and helping solve big problems. Browse open roles Bold ideas, powerful results Economists at Amazon are solvi",
-          "content_hash": "98f0e2707b3e02baf6a3a04cde647a4e7cd45df7632c8c8fd7d9cfbd0a5235e8",
+          "content_hash": "283aed1b3672e33214b5cb7fe7d27928030007bcfb066e5f7f1bd573b01fb5a7",
           "first_success_at": "2026-09-08T02:08:19+00:00",
-          "last_changed_at": "2026-11-09T21:28:20+00:00",
-          "last_checked_at": "2026-11-30T22:41:45+00:00",
+          "last_changed_at": "2026-12-01T00:07:55+00:00",
+          "last_checked_at": "2026-12-01T00:07:55+00:00",
           "last_error": null,
           "last_http_status": 200,
-          "last_success_at": "2026-11-30T22:41:45+00:00",
+          "last_success_at": "2026-12-01T00:07:55+00:00",
           "manual_review_required": false,
           "url": "https://www.amazon.jobs/en/job_categories/economics"
         },
@@ -30,10 +30,10 @@
           "content_hash": "0302cc958238378c293a2d65bee47b199b99c2394481fc325737550f6704d5ab",
           "first_success_at": "2026-09-08T02:08:19+00:00",
           "last_changed_at": "2026-11-30T22:41:45+00:00",
-          "last_checked_at": "2026-11-30T22:41:45+00:00",
+          "last_checked_at": "2026-12-01T00:07:55+00:00",
           "last_error": null,
           "last_http_status": 200,
-          "last_success_at": "2026-11-30T22:41:45+00:00",
+          "last_success_at": "2026-12-01T00:07:55+00:00",
           "manual_review_required": false,
           "url": "https://www.amazon.science/research-areas/economics"
         }
@@ -49,10 +49,10 @@
           "content_hash": "bd621772909e41a8a93ccb53e3ec233f3e576877eff82f76f1ec7974145b0200",
           "first_success_at": "2026-09-08T02:08:19+00:00",
           "last_changed_at": "2026-11-23T21:30:32+00:00",
-          "last_checked_at": "2026-11-30T22:41:45+00:00",
+          "last_checked_at": "2026-12-01T00:07:55+00:00",
           "last_error": null,
           "last_http_status": 200,
-          "last_success_at": "2026-11-30T22:41:45+00:00",
+          "last_success_at": "2026-12-01T00:07:55+00:00",
           "manual_review_required": false,
           "url": "https://www.analysisgroup.com/about/diversity-equity-and-inclusion-at-analysis-group/ignite-at-ag-externship/"
         }
@@ -68,10 +68,10 @@
           "content_hash": "5a8fe38ce7fa1dbb25649cd5b4f753fc633e91cb863f4df7b27777d7ed832e81",
           "first_success_at": "2026-09-08T02:08:19+00:00",
           "last_changed_at": "2026-10-05T18:33:15+00:00",
-          "last_checked_at": "2026-11-30T22:41:45+00:00",
+          "last_checked_at": "2026-12-01T00:07:55+00:00",
           "last_error": null,
           "last_http_status": 200,
-          "last_success_at": "2026-11-30T22:41:45+00:00",
+          "last_success_at": "2026-12-01T00:07:55+00:00",
           "manual_review_required": false,
           "url": "https://www.bateswhite.com/careers/phd"
         }
@@ -87,10 +87,10 @@
           "content_hash": "6cbdaee4e103043975014145f2631a29212ad88cd55a4d6680a0b4ca5baad251",
           "first_success_at": "2026-09-28T17:42:10+00:00",
           "last_changed_at": "2026-11-09T19:53:37+00:00",
-          "last_checked_at": "2026-11-30T22:41:45+00:00",
+          "last_checked_at": "2026-12-01T00:07:55+00:00",
           "last_error": null,
           "last_http_status": 200,
-          "last_success_at": "2026-11-30T22:41:45+00:00",
+          "last_success_at": "2026-12-01T00:07:55+00:00",
           "manual_review_required": false,
           "url": "https://www.brattle.com/careers/"
         }
@@ -101,8 +101,8 @@
       "manual_review_required": true,
       "sources": {
         "https://www.citadel.com/careers/programs-and-events/phd-summit/": {
-          "consecutive_failures": 25,
-          "last_checked_at": "2026-11-30T22:41:45+00:00",
+          "consecutive_failures": 26,
+          "last_checked_at": "2026-12-01T00:07:55+00:00",
           "last_error": "HTTP Error 403: Forbidden",
           "manual_review_required": true,
           "url": "https://www.citadel.com/careers/programs-and-events/phd-summit/"
@@ -119,10 +119,10 @@
           "content_hash": "822f043900f9da2a33b29640ac89ad0b64ced4d1311748609787f9ebf4f54018",
           "first_success_at": "2026-09-08T02:08:19+00:00",
           "last_changed_at": "2026-11-30T22:41:45+00:00",
-          "last_checked_at": "2026-11-30T22:41:45+00:00",
+          "last_checked_at": "2026-12-01T00:07:55+00:00",
           "last_error": null,
           "last_http_status": 200,
-          "last_success_at": "2026-11-30T22:41:45+00:00",
+          "last_success_at": "2026-12-01T00:07:55+00:00",
           "manual_review_required": false,
           "url": "https://www.compasslexecon.com/careers/"
         }
@@ -138,10 +138,10 @@
           "content_hash": "f8a9c72d71eec72466300951854f8558b7643120e02c0e3aa79d160b32ddd773",
           "first_success_at": "2026-09-08T02:08:19+00:00",
           "last_changed_at": "2026-11-23T21:30:32+00:00",
-          "last_checked_at": "2026-11-30T22:41:45+00:00",
+          "last_checked_at": "2026-12-01T00:07:55+00:00",
           "last_error": null,
           "last_http_status": 200,
-          "last_success_at": "2026-11-30T22:41:45+00:00",
+          "last_success_at": "2026-12-01T00:07:55+00:00",
           "manual_review_required": false,
           "url": "https://www.rff.org/"
         }
@@ -159,10 +159,10 @@
           "content_hash": "2cba27679aa5319f17779837c99cd25e4433c29ed777001b951aeb9a49ea15a4",
           "first_success_at": "2026-09-08T02:08:08+00:00",
           "last_changed_at": "2026-11-30T22:41:31+00:00",
-          "last_checked_at": "2026-11-30T22:41:31+00:00",
+          "last_checked_at": "2026-12-01T00:07:39+00:00",
           "last_error": null,
           "last_http_status": 200,
-          "last_success_at": "2026-11-30T22:41:31+00:00",
+          "last_success_at": "2026-12-01T00:07:39+00:00",
           "manual_review_required": false,
           "url": "https://www.aere.org/summer-conference"
         }
@@ -173,8 +173,8 @@
       "manual_review_required": true,
       "sources": {
         "https://cenrep.ncsu.edu/events/camp-resources/": {
-          "consecutive_failures": 25,
-          "last_checked_at": "2026-11-30T22:41:31+00:00",
+          "consecutive_failures": 26,
+          "last_checked_at": "2026-12-01T00:07:39+00:00",
           "last_error": "HTTP Error 403: Forbidden",
           "manual_review_required": true,
           "url": "https://cenrep.ncsu.edu/events/camp-resources/"
@@ -186,8 +186,8 @@
       "manual_review_required": true,
       "sources": {
         "https://cepr.org/events/event-series/political-economy-programme-meeting": {
-          "consecutive_failures": 25,
-          "last_checked_at": "2026-11-30T22:41:31+00:00",
+          "consecutive_failures": 26,
+          "last_checked_at": "2026-12-01T00:07:39+00:00",
           "last_error": "HTTP Error 403: Forbidden",
           "manual_review_required": true,
           "url": "https://cepr.org/events/event-series/political-economy-programme-meeting"
@@ -204,10 +204,10 @@
           "content_hash": "a0602763bce1a8f68dc773bc7767f5a8994e3142073f5cf942dde050ce6a572d",
           "first_success_at": "2026-09-08T02:08:08+00:00",
           "last_changed_at": "2026-09-21T15:55:45+00:00",
-          "last_checked_at": "2026-11-30T22:41:31+00:00",
+          "last_checked_at": "2026-12-01T00:07:39+00:00",
           "last_error": null,
           "last_http_status": 200,
-          "last_success_at": "2026-11-30T22:41:31+00:00",
+          "last_success_at": "2026-12-01T00:07:39+00:00",
           "manual_review_required": false,
           "url": "https://www.colorado.edu/economics/news-events/cu-environmental-resource-economics-workshop"
         }
@@ -223,10 +223,10 @@
           "content_hash": "b84c5d77445f1446bba4916da6b8e19a9a8b602ef9d8eafd571b9c62315b5929",
           "first_success_at": "2026-09-08T02:08:08+00:00",
           "last_changed_at": "2026-09-08T02:08:08+00:00",
-          "last_checked_at": "2026-11-30T22:41:31+00:00",
+          "last_checked_at": "2026-12-01T00:07:39+00:00",
           "last_error": null,
           "last_http_status": 200,
-          "last_success_at": "2026-11-30T22:41:31+00:00",
+          "last_success_at": "2026-12-01T00:07:39+00:00",
           "manual_review_required": false,
           "url": "https://sites.google.com/view/devpec/submit-your-paper"
         }
@@ -234,19 +234,19 @@
     },
     "ftc_micro": {
       "all_sources_ok": false,
-      "manual_review_required": false,
+      "manual_review_required": true,
       "sources": {
         "https://www.ftc.gov/microeconomics": {
-          "consecutive_failures": 1,
+          "consecutive_failures": 2,
           "content_excerpt": "Nineteenth Annual Microeconomics Conference | Federal Trade Commission Skip to main content An official website of the United States government Here\u2019s how you know Here's how you know The .gov means it\u2019s official. Federal government websites often end in .gov or .mil. Before sharing sensitive information, make sure you\u2019re on a federal government site. The site is secure. The https:// ensures that you are connecting to the official website and that any information you provide is encrypted and tra",
           "content_hash": "a35fa6ba7eb1a2a164b566c1991112c979a6f69e68d97f64095b379e3be3e3f2",
           "first_success_at": "2026-09-08T02:08:08+00:00",
           "last_changed_at": "2026-11-23T21:30:16+00:00",
-          "last_checked_at": "2026-11-30T22:41:31+00:00",
+          "last_checked_at": "2026-12-01T00:07:39+00:00",
           "last_error": "HTTP Error 404: Not Found",
           "last_http_status": 200,
           "last_success_at": "2026-11-23T22:42:19+00:00",
-          "manual_review_required": false,
+          "manual_review_required": true,
           "url": "https://www.ftc.gov/microeconomics"
         }
       }
@@ -261,10 +261,10 @@
           "content_hash": "c253f6039f3dec693de1e78c853eb9a95a366a4f4de333dede757ec109725296",
           "first_success_at": "2026-09-08T02:08:08+00:00",
           "last_changed_at": "2026-10-26T16:10:53+00:00",
-          "last_checked_at": "2026-11-30T22:41:31+00:00",
+          "last_checked_at": "2026-12-01T00:07:39+00:00",
           "last_error": null,
           "last_http_status": 200,
-          "last_success_at": "2026-11-30T22:41:31+00:00",
+          "last_success_at": "2026-12-01T00:07:39+00:00",
           "manual_review_required": false,
           "url": "https://publish.illinois.edu/heartland/"
         }
@@ -280,10 +280,10 @@
           "content_hash": "6066e03cc91175592ec999b03762dad907f6a64d5ecc530bc8d1f01f2de21772",
           "first_success_at": "2026-09-08T02:08:08+00:00",
           "last_changed_at": "2026-10-05T18:33:00+00:00",
-          "last_checked_at": "2026-11-30T22:41:31+00:00",
+          "last_checked_at": "2026-12-01T00:07:39+00:00",
           "last_error": null,
           "last_http_status": 200,
-          "last_success_at": "2026-11-30T22:41:31+00:00",
+          "last_success_at": "2026-12-01T00:07:39+00:00",
           "manual_review_required": false,
           "url": "https://www.indorgsociety.org/conference"
         }
@@ -299,10 +299,10 @@
           "content_hash": "786690d4309592f2d6388b0c566e01d353698e8643b19e798dfb1430d8390a9e",
           "first_success_at": "2026-10-19T16:31:00+00:00",
           "last_changed_at": "2026-11-30T22:41:31+00:00",
-          "last_checked_at": "2026-11-30T22:41:31+00:00",
+          "last_checked_at": "2026-12-01T00:07:39+00:00",
           "last_error": null,
           "last_http_status": 200,
-          "last_success_at": "2026-11-30T22:41:31+00:00",
+          "last_success_at": "2026-12-01T00:07:39+00:00",
           "manual_review_required": false,
           "url": "https://www.nber.org/calls-papers-and-proposals/economic-analysis-regulation"
         }
@@ -318,10 +318,10 @@
           "content_hash": "dc39ce2befdb76a55a19009917a32f13e2cafe00d55f8974841a0874cb07e71c",
           "first_success_at": "2026-09-08T02:08:08+00:00",
           "last_changed_at": "2026-11-30T22:41:31+00:00",
-          "last_checked_at": "2026-11-30T22:41:31+00:00",
+          "last_checked_at": "2026-12-01T00:07:39+00:00",
           "last_error": null,
           "last_http_status": 200,
-          "last_success_at": "2026-11-30T22:41:31+00:00",
+          "last_success_at": "2026-12-01T00:07:39+00:00",
           "manual_review_required": false,
           "url": "https://www.nber.org/calls-papers-and-proposals"
         }
@@ -337,10 +337,10 @@
           "content_hash": "0c3c928c46d12481413eecc4ba1de43efbf8fbec5fbbff9672c33ba845a64b13",
           "first_success_at": "2026-09-08T02:08:08+00:00",
           "last_changed_at": "2026-09-28T17:41:58+00:00",
-          "last_checked_at": "2026-11-30T22:41:31+00:00",
+          "last_checked_at": "2026-12-01T00:07:39+00:00",
           "last_error": null,
           "last_http_status": 200,
-          "last_success_at": "2026-11-30T22:41:31+00:00",
+          "last_success_at": "2026-12-01T00:07:39+00:00",
           "manual_review_required": false,
           "url": "https://economics.stanford.edu/site/paper-submission"
         }
@@ -356,10 +356,10 @@
           "content_hash": "1845edcd9221834ec90f0b300c4fff5cb9d5b04cece0dfdafc9d4d78845b971a",
           "first_success_at": "2026-09-08T02:08:08+00:00",
           "last_changed_at": "2026-11-02T19:33:37+00:00",
-          "last_checked_at": "2026-11-30T22:41:31+00:00",
+          "last_checked_at": "2026-12-01T00:07:39+00:00",
           "last_error": null,
           "last_http_status": 200,
-          "last_success_at": "2026-11-30T22:41:31+00:00",
+          "last_success_at": "2026-12-01T00:07:39+00:00",
           "manual_review_required": false,
           "url": "https://occasionalworkshop.weebly.com/"
         }
@@ -375,10 +375,10 @@
           "content_hash": "d1d91b7322c6120763b8a6f4225099ac3ea2f365c60426143084d59ae958bf47",
           "first_success_at": "2026-09-08T02:08:08+00:00",
           "last_changed_at": "2026-09-21T15:55:45+00:00",
-          "last_checked_at": "2026-11-30T22:41:31+00:00",
+          "last_checked_at": "2026-12-01T00:07:39+00:00",
           "last_error": null,
           "last_http_status": 200,
-          "last_success_at": "2026-11-30T22:41:31+00:00",
+          "last_success_at": "2026-12-01T00:07:39+00:00",
           "manual_review_required": false,
           "url": "https://sites.wustl.edu/egsc/"
         }
